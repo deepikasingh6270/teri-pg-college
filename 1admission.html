@@ -1,0 +1,194 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+    <!----------navbar------------->
+    <nav>
+        <div class="bg-indigo-950 h-[160px] w-full items-center justify-between flex">
+            <div id="left">
+                <img class="h-[155px] w-[300px] ml-[80px]" src="https://teri.ac.in/assets/img/logo.png" alt="">
+            </div>
+            <div id="right" class="flex items-center text-white text-[16px] mr-[12px]">
+                <ul class="flex gap-5 relative">
+                    <li><a href="index.html">HOME</a></li>
+
+                    <!-- ABOUT US with dropdown -->
+                    <li class="relative group">
+                        <a href="#">ABOUT US</a>
+
+                        <ul
+                            class="absolute top-full left-0 hidden group-hover:block bg-white text-black w-[180px] shadow-lg rounded z-50">
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="1about.html">Genesis & Growth Of TERI</a>
+                            </li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="2about.html">Chairman's Message</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="3about.html">Director's Message</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="4about.html">Affiliation</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="5about.html">Awards & Achievements</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li class="relative group"><a href="#">PROGRAMS</a>
+                        <ul class="absolute hidden group-hover:block bg-white text-black w-[180px] shadow-lg rounded">
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="1program.html">MCA</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="2program.html">MBA</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="3program.html">BCA</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="4program.html">BBA</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="5program.html">O-Leval</a></li>
+
+                        </ul>
+                    </li>
+                    <li class="relative group"><a href="#">ADMISSION</a>
+                        <ul class="absolute hidden group-hover:block bg-white text-black w-[180px] shadow-lg rounded">
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="1admission.html">Apply Online</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="2admission.html">Academic Programs</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="3admission.html">Admission Procedure</a>
+                            </li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="4admission.html">Fee Structure</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="5admission.html">Hostel</a></li>
+
+                        </ul>
+                    </li>
+                    <li class="relative group"><a href="#">ACADEMICS</a>
+                        <ul class="absolute hidden group-hover:block bg-white text-black w-[180px] shadow-lg rounded">
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="1academics.html">Examination</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="2academics.html">E-Learning Resources</a>
+                            </li>
+
+
+                        </ul>
+                    </li>
+                    <li class="relative group"><a href="#">PLACEMENT</a>
+                        <ul class="absolute hidden group-hover:block bg-white text-black w-[180px] shadow-lg rounded">
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="1placement.html">Training & Placement
+                                    Cell</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="2placement.html">Recruiters</a></li>
+
+
+                        </ul>
+                    </li>
+                    <li class="relative group"><a href="#">EVENTS</a>
+                        <ul class="absolute hidden group-hover:block bg-white text-black w-[180px] shadow-lg rounded">
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="1event.html">Seminar/Conference</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="2event.html">Faculty Development
+                                    Program</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="3event.html">Fresher-Farewell</a></li>
+
+
+                        </ul>
+                    </li>
+                    <li class="relative group"><a href="#">STUDENT SUPPORT</a>
+                        <ul class="absolute hidden group-hover:block bg-white text-black w-[180px] shadow-lg rounded">
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="1student.html">Proctorial Board</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="2student.html">Result</a></li>
+                            <li class="px-4 py-2 hover:bg-gray-200"><a href="3student.html">Holidays List</a></li>
+
+
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="flex h-[200px] w-[1030px] ml-[120px]">
+        <img class="h-[150px] "
+            src="data:image/png;base64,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"
+            alt="">
+        <div>
+            <h1 class="text-red-700 text-[34px] ml-[80px]">Technical Education & Research Institute</h1>
+            <p class="text-red-700 ml-[170px] text-[20px]">Post-Graduate College, Ghazipur-233001, UP, India</p>
+            <p class="text-red-700 text-[17px] ml-[200px] mb-[7px]">Phone No : 0548-2222087 Fax. No : 0548-2220045</p>
+            <p class="text-red-700 text-[18px] ml-[230px] font-semibold">Welcome in Online Registration Portal</p>
+            <p class="text-red-700 text-[17px] ml-[170px]">MBA / MCA / BBA / BCA / O Level Admission Form 2025-26</p>
+        </div>
+    </div>
+    <!------div------->
+    <div class="h-[760px] w-[1030px] ml-[120px] text-red-100 shadow-xl bg-slate-100 rounded-[5px]">
+        <p class="text-white bg-red-700 h-[30px] w-full rounded-t-[5px]"> Important Instructions for Admission 2025-26
+        </p>
+        <p class="text-black px-2 py-1 text-[14px]"> <span class="text-[16px] text-gray-950 font-semibold">Submission of
+                application form:</span> The online application form shall be filled online from 02/04/2025 on
+            Official website: <span class="text-[16px] text-gray-950 font-semibold">www.teri.ac.in .</span> After
+            completion of online application, take a printout of the complete
+            application form and the hard copy of the application form must be submitted to the Institute office on all
+            working days (from 10:30 AM to 04:00 PM). Failing this your application for admission will not be
+            considered.</p>
+        <p class="text-black px-2 py-1 text-[14px]">In addition to submission of the on-line applications, the
+            downloaded hard copy of the application form along
+            with requisite documents. Following documents/certificates (Self attested) are to submitted along with the
+            downloaded application form of the Online Admission Application, failing which the candidature would not be
+            considered:</p>
+        <p class="text-black px-[40px] py-1 text-[14px]">1- Copy of Matriculation/10th standard or equivalent
+            certificate
+            indicating date of Birth or mark sheet issued by Central/State Board indicating Date of Birth in support of
+            their claim of age.Copy of Matriculation/10th standard or equivalent certificate indicating date of Birth or
+            mark sheet issued by Central/State Board indicating Date of Birth in support of their claim of age.</p>
+        <p class="text-black px-[40px] py-1 text-[14px]">2- Copies of degree / diploma certificate along with marks
+            statement
+            pertaining to all the academic years as proof of educational qualification claimed.</p>
+        <p class="text-black px-[40px] py-1 text-[14px]">3- Copy of Latest domicile and caste certificates candidates
+            seeking
+            reservation.</p>
+        <p class="text-black px-[40px] py-1 text-[14px]">4- Copy of Photo identity card i.e Aadhar Card.</p>
+        <p class="text-black px-[40px] py-1 text-[14px]">5- Candidates who have appeared in the qualifying examination
+            but
+            have not yet received their results are also eligible to apply. However, upon result declaration, they must
+            submit the details of the qualifying examination.</p>
+        <p class="text-black px-[40px] py-1 text-[14px]">6- Candidate must have passed in the qualifying examination
+            before the admission.</p>
+        <p class="text-black px-2 py-1 text-[14px]"> <span class="text-[16px] text-gray-950 font-semibold">Application
+                Fee:</span>The application fee for the application is Rs. 300/- (Rupees three hundred only). Candidates
+            are required to pay fee in cash at the Institution office in all working days. (10:30 am to 04:00 pm)</p>
+        <p class="text-black px-2 py-1 text-[14px]"> <span class="text-[16px] text-gray-950 font-semibold">Admission
+                Procedure:
+            </span>Candidates seeking admission to MBA/MCA are required to take the CUET(PG) conducted every year. 15%
+            Seats of Management quota and the vacant seats, if any, are filled directly as per university norms and
+            guidelines.
+            For admission to BBA/BCA candidates have to take a Common Entrance Test (CET) conducted by the institute
+            every year in the month of June-July / merit basis.
+            In O Level only direct admission mode is followed.
+        </p>
+        <h1 class="text-[16px] text-gray-950 font-semibold px-2 py-1">Keep the following items in your hand before
+            applying:</h1>
+        <p class="text-black px-[40px] py-1 text-[14px]">1- Aadhar Number, Mobile Number and Email Id.</p>
+        <p class="text-black px-[40px] py-1 text-[14px]">2- Academic Records to fill academic details.</p>
+        <p class="text-black px-[40px] py-1 text-[14px]">3-Scanned photo and signature of size 50 kb.</p>
+        <p class="text-black px-[40px] py-1 text-[14px]">4-You can apply to fill only mandatory fields only.(Mandatory
+            Fields *)</p>
+        <p class="text-black px-2 py-1 text-[14px]"><span class="text-[16px] text-gray-950 font-semibold">Note:</span>
+            This is only pre registration form.
+            Admission will confirm after approval of admission committee.</p>
+        <p class="text-black px-2 py-1 text-[14px]">For any query or issues related with online application please email
+            to us<span class="text-[16px] text-blue-800 font-semibold"> : teripgcadmission@gmail.com</span> :
+            teripgcadmission@gmail.com</p>
+
+    </div>
+    <!----buttom------>
+    <p class="text-red-700 ml-[120px] text-[16px] mr-[10px] w-[1030px] mt-[9px]"> <button
+            class="border-[2px] border-gray-600 mt-[20px] h-[15px] w-[15px] rounded-[4px]"></button> I,
+        hereby declare that, I agree to abide by the rules and regulations of institution and also to the decision of
+        the Registration authority, regarding my eligibility for registration at the desired level. I have noted that
+        the Registration Authority has the right to withhold my registration application or cancel Registration in
+        addition to any other action as may be deemed fit in the event of any of the statements made above being found
+        incorrect.</p>
+
+        <button class="h-[34px] w-[300px] bg-red-700 rounded-[3px] ml-[500px] mt-[30px] text-white">Proceed to Aplly Online</button>
+         <button class="h-[34px] w-[300px] bg-red-700 rounded-[3px] ml-[500px] mt-[30px] text-white">Print/Edit application </button>
+
+
+
+
+    <div class="h-[900px]"></div>
+
+</body>
+
+</html>
